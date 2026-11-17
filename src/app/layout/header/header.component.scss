@@ -192,7 +192,7 @@
     left: 3px;
     width: calc(50% - 3px);
     border-radius: 999px;
-    background: linear-gradient(135deg, var(--accent-bronze) 0%, var(--accent-bronze-muted) 100%);
+    background: var(--accent-bronze);
     box-shadow: 0 2px 10px rgba(197, 131, 43, 0.28);
     transform: translateX(0);
     transition: transform 0.38s var(--ease-luxury);
