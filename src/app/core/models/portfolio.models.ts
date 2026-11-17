@@ -9,7 +9,11 @@ export interface ProjectItem {
   previewImage: string;
   githubUrl: string;
   liveUrl: string;
+  liveLabelKey?: string;
+  secondaryLiveUrl?: string;
+  secondaryLiveLabelKey?: string;
   subdomainLabel: string;
+  secondarySubdomainLabel?: string;
 }
 
 export interface SkillItem {

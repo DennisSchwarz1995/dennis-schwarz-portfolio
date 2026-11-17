@@ -54,6 +54,15 @@ export class ProjectsComponent {
       HTML: 'assets/img/html.png',
       CSS: 'assets/img/css.png',
       Firebase: 'assets/img/firebase.png',
+      React: 'assets/img/react.png',
+      'Next.js': 'assets/img/nextjs.svg',
+      'Tailwind CSS': 'assets/img/tailwind.svg',
+      'Radix UI Primitives': 'assets/img/radix.svg',
+      Zustand: 'assets/img/zustand.svg',
+      TanStack: 'assets/img/tanstack.svg',
+      Docker: 'assets/img/docker.svg',
+      'Traefik v3': 'assets/img/traefik.svg',
+      'GitHub Actions CI/CD': 'assets/img/github_actions.svg',
     };
     return map[tech] ?? 'assets/img/javascript.png';
   }
