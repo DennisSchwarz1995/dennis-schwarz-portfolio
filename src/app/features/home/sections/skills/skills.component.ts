@@ -120,9 +120,16 @@ export class SkillsComponent {
       layer: 'apps',
     },
     {
-      domain: 'sharkie.dennis-schwarz.dev',
+      domain: 'shop.dennis-schwarz.dev',
       role: 'Isolated App Container',
-      href: 'https://sharkie.dennis-schwarz.dev',
+      href: 'https://shop.dennis-schwarz.dev',
+      external: true,
+      layer: 'apps',
+    },
+    {
+      domain: 'dashboard.dennis-schwarz.dev',
+      role: 'Isolated App Container',
+      href: 'https://dashboard.dennis-schwarz.dev',
       external: true,
       layer: 'apps',
     },
