@@ -51,20 +51,53 @@ export const PORTFOLIO_PROJECTS: readonly ProjectItem[] = [
   },
 ];
 
+export const TECH_ICONS: Readonly<Record<string, string>> = {
+  Angular: 'assets/img/skills/angular.svg',
+  React: 'assets/img/skills/react.svg',
+  'Next.js': 'assets/img/skills/next.js.svg',
+  'Vue.js': 'assets/img/skills/vue.js.svg',
+  TypeScript: 'assets/img/skills/typescript.svg',
+  JavaScript: 'assets/img/skills/javascript.svg',
+  HTML5: 'assets/img/skills/html5.svg',
+  HTML: 'assets/img/skills/html5.svg',
+  'SCSS / CSS3': 'assets/img/skills/css3.svg',
+  CSS3: 'assets/img/skills/css3.svg',
+  CSS: 'assets/img/skills/css3.svg',
+  'Tailwind CSS': 'assets/img/skills/tailwind-css.svg',
+  'Radix UI Primitives': 'assets/img/skills/radix.svg',
+  Zustand: 'assets/img/skills/zustand.svg',
+  TanStack: 'assets/img/skills/tanstack.svg',
+  'REST API': 'assets/img/skills/rest-api.svg',
+  Firebase: 'assets/img/skills/firebase.svg',
+  Docker: 'assets/img/skills/docker.svg',
+  Traefik: 'assets/img/skills/traefik-proxy.svg',
+  'Traefik v3': 'assets/img/skills/traefik-proxy.svg',
+  Nginx: 'assets/img/skills/nginx.svg',
+  Git: 'assets/img/skills/git.svg',
+  GitHub: 'assets/img/skills/github.svg',
+  'GitHub Actions': 'assets/img/skills/github-actions.svg',
+  'GitHub Actions CI/CD': 'assets/img/skills/github-actions.svg',
+};
+
 export const PORTFOLIO_SKILLS: readonly SkillItem[] = [
-  { name: 'Angular', icon: 'assets/img/angular.png', category: 'core' },
-  { name: 'TypeScript', icon: 'assets/img/typescript.png', category: 'core' },
-  { name: 'JavaScript', icon: 'assets/img/javascript.png', category: 'core' },
-  { name: 'HTML5', icon: 'assets/img/html.png', category: 'core' },
-  { name: 'SCSS / CSS3', icon: 'assets/img/css.png', category: 'core' },
-  { name: 'Firebase', icon: 'assets/img/firebase.png', category: 'core' },
-  { name: 'REST API', icon: 'assets/img/rest_api.png', category: 'core' },
-  { name: 'Material Design', icon: 'assets/img/material_design.png', category: 'core' },
-  { name: 'Git', icon: 'assets/img/git.png', category: 'core' },
-  { name: 'Scrum', icon: 'assets/img/scrum.png', category: 'core' },
-  { name: 'Growth Mindset', icon: 'assets/img/growth_mindset.png', category: 'core' },
-  { name: 'React', icon: 'assets/img/react.png', category: 'exploring' },
-  { name: 'Vue.js', icon: 'assets/img/vue_js.png', category: 'exploring' },
+  { name: 'Angular', icon: TECH_ICONS['Angular'], category: 'core' },
+
+  { name: 'TypeScript', icon: TECH_ICONS['TypeScript'], category: 'core' },
+  { name: 'JavaScript', icon: TECH_ICONS['JavaScript'], category: 'core' },
+  { name: 'HTML5', icon: TECH_ICONS['HTML5'], category: 'core' },
+  { name: 'SCSS / CSS3', icon: TECH_ICONS['SCSS / CSS3'], category: 'core' },
+  { name: 'Tailwind CSS', icon: TECH_ICONS['Tailwind CSS'], category: 'core' },
+  { name: 'REST API', icon: TECH_ICONS['REST API'], category: 'core' },
+  { name: 'Firebase', icon: TECH_ICONS['Firebase'], category: 'core' },
+  { name: 'Docker', icon: TECH_ICONS['Docker'], category: 'core' },
+  { name: 'Traefik', icon: TECH_ICONS['Traefik'], category: 'core' },
+  { name: 'Nginx', icon: TECH_ICONS['Nginx'], category: 'core' },
+  { name: 'Git', icon: TECH_ICONS['Git'], category: 'core' },
+  { name: 'GitHub', icon: TECH_ICONS['GitHub'], category: 'core' },
+  { name: 'GitHub Actions', icon: TECH_ICONS['GitHub Actions'], category: 'core' },
+  { name: 'React', icon: TECH_ICONS['React'], category: 'exploring' },
+  { name: 'Next.js', icon: TECH_ICONS['Next.js'], category: 'exploring' },
+  { name: 'Vue.js', icon: TECH_ICONS['Vue.js'], category: 'exploring' },
 ];
 
 export const PORTFOLIO_TESTIMONIALS: readonly TestimonialItem[] = [
@@ -87,4 +120,3 @@ export const PORTFOLIO_TESTIMONIALS: readonly TestimonialItem[] = [
     roleKey: 'BACKEND_DEVELOPER',
   },
 ];
-

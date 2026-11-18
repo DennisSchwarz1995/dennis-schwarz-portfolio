@@ -5,7 +5,7 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { PORTFOLIO_PROJECTS } from '../../../../core/data/portfolio.data';
+import { PORTFOLIO_PROJECTS, TECH_ICONS } from '../../../../core/data/portfolio.data';
 import { ScrollRevealDirective } from '../../../../core/directives/scroll-reveal.directive';
 import { TooltipDirective } from '../../../../core/directives/tooltip.directive';
 import { ProjectItem } from '../../../../core/models/portfolio.models';
@@ -47,24 +47,7 @@ export class ProjectsComponent {
   }
 
   getTechIcon(tech: string): string {
-    const map: Record<string, string> = {
-      Angular: 'assets/img/angular.png',
-      TypeScript: 'assets/img/typescript.png',
-      JavaScript: 'assets/img/javascript.png',
-      HTML: 'assets/img/html.png',
-      CSS: 'assets/img/css.png',
-      Firebase: 'assets/img/firebase.png',
-      React: 'assets/img/react.png',
-      'Next.js': 'assets/img/nextjs.svg',
-      'Tailwind CSS': 'assets/img/tailwind.svg',
-      'Radix UI Primitives': 'assets/img/radix.svg',
-      Zustand: 'assets/img/zustand.svg',
-      TanStack: 'assets/img/tanstack.svg',
-      Docker: 'assets/img/docker.svg',
-      'Traefik v3': 'assets/img/traefik.svg',
-      'GitHub Actions CI/CD': 'assets/img/github_actions.svg',
-    };
-    return map[tech] ?? 'assets/img/javascript.png';
+    return TECH_ICONS[tech] ?? TECH_ICONS['JavaScript'];
   }
 
   @HostListener('document:keydown', ['$event'])
