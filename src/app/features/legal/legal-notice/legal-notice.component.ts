@@ -12,7 +12,14 @@ import { SmoothScrollService } from '../../../core/services/smooth-scroll.servic
     <section class="legal-page">
       <div class="legal-page__inner">
         <a routerLink="/" class="legal-page__back">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+          >
             <path d="M19 12H5M12 19l-7-7 7-7" stroke-linecap="round" stroke-linejoin="round" />
           </svg>
           <span>{{ 'BACK_TO_HOME' | translate }}</span>
@@ -23,8 +30,8 @@ import { SmoothScrollService } from '../../../core/services/smooth-scroll.servic
         <h2>{{ 'LEGAL_NOTICE_PARAGRAPH' | translate }}</h2>
         <p>
           <strong>Dennis Schwarz</strong><br />
-          Zum Bremmenfeld 11<br />
-          66539 Neunkirchen (Saar)<br />
+          Vogelschlagstraße 18<br />
+          66538 Neunkirchen (Saar)<br />
           {{ 'COUNTRY' | translate }}
         </p>
 
@@ -37,8 +44,8 @@ import { SmoothScrollService } from '../../../core/services/smooth-scroll.servic
         <h2>{{ 'RESPONSIBLE_PARAGRAPH' | translate }}</h2>
         <p>
           Dennis Schwarz<br />
-          Zum Bremmenfeld 11<br />
-          66539 Neunkirchen (Saar)
+          Vogelschlagstraße 18<br />
+          66538 Neunkirchen (Saar)
         </p>
 
         <h2>{{ 'LIABILITY_FOR_CONTENT' | translate }}</h2>
@@ -70,4 +77,3 @@ export class LegalNoticeComponent {
     });
   }
 }
-
