@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <mask id="angular-cutout">
+      <rect width="128" height="128" fill="#fff"/>
+      <path fill="#000" d="M64 21.8L26.8 104.9h13.9l7.5-18.7h31.4l7.5 18.7h13.9L64 21.8z"/>
+    </mask>
+  </defs>
+  <g mask="url(#angular-cutout)">
+    <path fill="#DD0031" d="M64 6L8.8 25.7l8.4 72.9L64 124.5l46.8-25.9 8.4-72.9L64 6z"/>
+    <path fill="#C3002F" d="M64 6v118.5l46.8-25.9 8.4-72.9L64 6z"/>
+  </g>
+  <polygon fill="#DD0031" points="53.1,73.9 64,47.7 74.9,73.9"/>
+</svg>
