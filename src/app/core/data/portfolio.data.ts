@@ -35,6 +35,17 @@ export const PORTFOLIO_PROJECTS: readonly ProjectItem[] = [
     liveLabelKey: 'PROJECT_LIVE_SHOP_CTA',
     subdomainLabel: 'shop.dennis-schwarz.dev',
   },
+  {
+    id: 4,
+    indexLabel: '04',
+    title: 'Poke-Master-Dex',
+    descriptionKey: 'PROJECT_POKE_MASTER_DEX',
+    technologies: ['Angular', 'TypeScript', 'Firebase'],
+    previewImage: 'assets/img/poke_master_dex.png',
+    githubUrl: 'https://github.com/DennisSchwarz1995/poke-master-dex',
+    liveUrl: 'https://poke-master-dex.dennis-schwarz.dev/home',
+    subdomainLabel: 'poke-master-dex.dennis-schwarz.dev',
+  },
 ];
 
 export const TECH_ICONS: Readonly<Record<string, string>> = {

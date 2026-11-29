@@ -43,6 +43,7 @@
   "PROJECT_JOIN": "Kanban-inspired task management application. Create, prioritize, and organize workflows via fluid drag-and-drop interactions, user assignments, and custom categories.",
   "PROJECT_NEXUS": "Modular e-commerce platform combining a storefront and admin dashboard in a connected multi-app architecture, built with Next.js, React, TypeScript, Tailwind CSS, Zustand, and TanStack, and deployed via Docker, Traefik v3, and GitHub Actions.",
   "PROJECT_DA_BUBBLE": "Scalable real-time team messenger and project collaboration workspace engineered with Angular, TypeScript, and Firebase with channels, threads, and direct messaging.",
+  "PROJECT_POKE_MASTER_DEX": "Interactive Pokédex and team-builder web application featuring detailed stat breakdowns, type analytics, fast search and filtering, and cloud synchronization, built with Angular, TypeScript, and Firebase.",
 
   "TECHNOLOGIES": "Technologies & Infrastructure",
   "SKILL_SET": "Technology Stack",
