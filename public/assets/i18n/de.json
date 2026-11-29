@@ -43,6 +43,7 @@
   "PROJECT_JOIN": "Aufgabenmanager nach dem Vorbild des Kanban-Systems. Erstellen, priorisieren und organisieren Sie Aufgaben per flüssigem Drag-and-Drop, inklusive Benutzer- und Kategorienzuweisung.",
   "PROJECT_NEXUS": "Modulare E-Commerce-Plattform aus Storefront und Admin-Dashboard in einer vernetzten Multi-App-Architektur, entwickelt mit Next.js, React, TypeScript, Tailwind CSS, Zustand und TanStack sowie automatisiertem Deployment über Docker, Traefik v3 und GitHub Actions.",
   "PROJECT_DA_BUBBLE": "Skalierbarer Echtzeit-Team-Messenger und Projektmanagement-Workspace, entwickelt mit Angular, TypeScript und Firebase für direkte Kommunikation in Channels und Threads.",
+  "PROJECT_POKE_MASTER_DEX": "Interaktive Pokédex- und Team-Builder-Webanwendung mit detaillierten Statuswerten, Typen-Analysen, Such- und Filterfunktionen sowie Cloud-Synchronisation, entwickelt mit Angular, TypeScript und Firebase.",
 
   "TECHNOLOGIES": "Technologien & Infrastruktur",
   "SKILL_SET": "Technologie-Stack",
@@ -100,7 +101,7 @@
   "CONTACT_ME_FORM_INFO_NEED": "Auf der Suche nach einem engagierten Frontend-Entwickler?",
   "CONTACT_DIRECT_LABEL": "Direkter Kontakt",
   "CONTACT_LOCATION_LABEL": "Standort",
-  "CONTACT_LOCATION_VALUE": "66539 Neunkirchen (Saar), Deutschland",
+  "CONTACT_LOCATION_VALUE": "66538 Neunkirchen (Saar), Deutschland",
   "CONTACT_ME_FORM_NAME": "Ihr Name",
   "CONTACT_ME_FORM_NAME_PLACEHOLDER": "z. B. Max Mustermann",
   "CONTACT_ME_FORM_EMAIL": "Ihre E-Mail-Adresse",
