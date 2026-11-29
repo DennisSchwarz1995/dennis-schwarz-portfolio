@@ -86,7 +86,7 @@
                   class="project-card__link project-card__link--primary"
                   (click)="$event.stopPropagation()"
                 >
-                  <span>{{ (project.liveLabelKey ?? 'PROJECT_LIVE_CTA') | translate }}</span>
+                  <span>{{ project.liveLabelKey ?? 'PROJECT_LIVE_CTA' | translate }}</span>
                   <svg
                     width="15"
                     height="15"
@@ -102,34 +102,6 @@
                     />
                   </svg>
                 </a>
-
-                @if (project.secondaryLiveUrl) {
-                  <a
-                    [href]="project.secondaryLiveUrl"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="project-card__link project-card__link--primary"
-                    (click)="$event.stopPropagation()"
-                  >
-                    <span>{{
-                      (project.secondaryLiveLabelKey ?? 'PROJECT_LIVE_CTA') | translate
-                    }}</span>
-                    <svg
-                      width="15"
-                      height="15"
-                      viewBox="0 0 24 24"
-                      fill="none"
-                      stroke="currentColor"
-                      stroke-width="1.8"
-                    >
-                      <path
-                        d="M7 17L17 7M17 7H8M17 7V16"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                      />
-                    </svg>
-                  </a>
-                }
 
                 <a
                   [href]="project.githubUrl"
@@ -198,9 +170,6 @@
             <div class="modal__index-row">
               <span class="modal__index">{{ selected.indexLabel }}</span>
               <span class="modal__subdomain">{{ selected.subdomainLabel }}</span>
-              @if (selected.secondarySubdomainLabel) {
-                <span class="modal__subdomain">{{ selected.secondarySubdomainLabel }}</span>
-              }
             </div>
 
             <h3 class="modal__title">{{ selected.title }}</h3>
@@ -229,7 +198,7 @@
                 rel="noopener noreferrer"
                 class="btn btn--bronze"
               >
-                <span>{{ (selected.liveLabelKey ?? 'PROJECT_LIVE_CTA') | translate }}</span>
+                <span>{{ selected.liveLabelKey ?? 'PROJECT_LIVE_CTA' | translate }}</span>
                 <svg
                   class="btn__icon"
                   width="16"
@@ -246,34 +215,6 @@
                   />
                 </svg>
               </a>
-
-              @if (selected.secondaryLiveUrl) {
-                <a
-                  [href]="selected.secondaryLiveUrl"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  class="btn btn--bronze"
-                >
-                  <span>{{
-                    (selected.secondaryLiveLabelKey ?? 'PROJECT_LIVE_CTA') | translate
-                  }}</span>
-                  <svg
-                    class="btn__icon"
-                    width="16"
-                    height="16"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="currentColor"
-                    stroke-width="1.8"
-                  >
-                    <path
-                      d="M7 17L17 7M17 7H8M17 7V16"
-                      stroke-linecap="round"
-                      stroke-linejoin="round"
-                    />
-                  </svg>
-                </a>
-              }
 
               <a
                 [href]="selected.githubUrl"

@@ -10,10 +10,7 @@ export interface ProjectItem {
   githubUrl: string;
   liveUrl: string;
   liveLabelKey?: string;
-  secondaryLiveUrl?: string;
-  secondaryLiveLabelKey?: string;
   subdomainLabel: string;
-  secondarySubdomainLabel?: string;
 }
 
 export interface SkillItem {
@@ -36,4 +33,3 @@ export interface ContactPayload {
   privacyAccepted: boolean;
   website?: string;
 }
-
