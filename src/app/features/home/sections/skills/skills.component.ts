@@ -127,9 +127,9 @@ export class SkillsComponent {
       layer: 'apps',
     },
     {
-      domain: 'dashboard.dennis-schwarz.dev',
+      domain: 'poke-master-dex.dennis-schwarz.dev',
       role: 'Isolated App Container',
-      href: 'https://dashboard.dennis-schwarz.dev',
+      href: 'https://poke-master-dex.dennis-schwarz.dev/home',
       external: true,
       layer: 'apps',
     },
