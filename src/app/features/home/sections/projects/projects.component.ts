@@ -1,10 +1,4 @@
-import {
-  ChangeDetectionStrategy,
-  Component,
-  HostListener,
-  inject,
-  signal,
-} from '@angular/core';
+import { ChangeDetectionStrategy, Component, HostListener, inject, signal } from '@angular/core';
 import { PORTFOLIO_PROJECTS, TECH_ICONS } from '../../../../core/data/portfolio.data';
 import { ScrollRevealDirective } from '../../../../core/directives/scroll-reveal.directive';
 import { TooltipDirective } from '../../../../core/directives/tooltip.directive';
@@ -29,6 +23,13 @@ export class ProjectsComponent {
   openProject(project: ProjectItem): void {
     this.activeProject.set(project);
     this.smoothScroll.setScrollLocked(true);
+  }
+
+  onExternalLinkClick(event: MouseEvent): void {
+    event.stopPropagation();
+    if (event.detail > 0) {
+      (event.currentTarget as HTMLElement | null)?.blur();
+    }
   }
 
   closeProject(): void {

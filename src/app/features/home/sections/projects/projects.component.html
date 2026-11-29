@@ -84,7 +84,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="project-card__link project-card__link--primary"
-                  (click)="$event.stopPropagation()"
+                  (click)="onExternalLinkClick($event)"
                 >
                   <span>{{ project.liveLabelKey ?? 'PROJECT_LIVE_CTA' | translate }}</span>
                   <svg
@@ -108,7 +108,7 @@
                   target="_blank"
                   rel="noopener noreferrer"
                   class="project-card__link"
-                  (click)="$event.stopPropagation()"
+                  (click)="onExternalLinkClick($event)"
                 >
                   <span>GitHub</span>
                   <svg

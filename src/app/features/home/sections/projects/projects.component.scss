@@ -329,8 +329,8 @@
   }
 
   &:hover,
-  &:focus-visible,
-  &:focus-within {
+  .projects__grid:not(:has(.project-card:hover)) &:focus-visible,
+  .projects__grid:not(:has(.project-card:hover)) &:has(:focus-visible) {
     z-index: 3;
     flex: 2.65 1 0%;
     border-color: #6c4c22;
