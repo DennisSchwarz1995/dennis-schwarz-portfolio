@@ -130,15 +130,6 @@
     white-space: nowrap;
   }
 
-  &__index {
-    font-weight: 600;
-    color: var(--accent-bronze);
-  }
-
-  &__sep {
-    color: var(--accent-bronze-muted);
-  }
-
   &__category {
     color: var(--text-secondary);
   }
@@ -429,13 +420,6 @@
     align-items: center;
     gap: 0.6rem;
     margin-bottom: 0.75rem;
-  }
-
-  &__index {
-    font-family: var(--font-mono);
-    font-size: 1.1rem;
-    font-weight: 600;
-    color: var(--accent-bronze);
   }
 
   &__subdomain {

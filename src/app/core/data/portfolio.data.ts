@@ -3,7 +3,6 @@ import { ProjectItem, SkillItem, TestimonialItem } from '../models/portfolio.mod
 export const PORTFOLIO_PROJECTS: readonly ProjectItem[] = [
   {
     id: 1,
-    indexLabel: '01',
     title: 'Join',
     descriptionKey: 'PROJECT_JOIN',
     technologies: ['JavaScript', 'HTML', 'CSS'],
@@ -14,7 +13,6 @@ export const PORTFOLIO_PROJECTS: readonly ProjectItem[] = [
   },
   {
     id: 2,
-    indexLabel: '02',
     title: 'DA Bubble',
     descriptionKey: 'PROJECT_DA_BUBBLE',
     technologies: ['Angular', 'TypeScript', 'Firebase'],
@@ -25,7 +23,6 @@ export const PORTFOLIO_PROJECTS: readonly ProjectItem[] = [
   },
   {
     id: 3,
-    indexLabel: '03',
     title: 'Nexus',
     descriptionKey: 'PROJECT_NEXUS',
     technologies: ['React', 'Next.js', 'TypeScript'],
@@ -37,7 +34,6 @@ export const PORTFOLIO_PROJECTS: readonly ProjectItem[] = [
   },
   {
     id: 4,
-    indexLabel: '04',
     title: 'Poke-Master-Dex',
     descriptionKey: 'PROJECT_POKE_MASTER_DEX',
     technologies: ['Angular', 'TypeScript', 'Firebase'],

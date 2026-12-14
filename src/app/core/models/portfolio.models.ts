@@ -2,7 +2,6 @@ export type SupportedLang = 'de' | 'en';
 
 export interface ProjectItem {
   id: number;
-  indexLabel: string;
   title: string;
   descriptionKey: string;
   technologies: string[];
