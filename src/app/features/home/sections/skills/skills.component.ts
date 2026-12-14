@@ -9,7 +9,6 @@ export type InfraLayerId = 'edge' | 'cicd' | 'proxy' | 'apps' | 'mailer';
 
 export interface InfraLayer {
   readonly id: InfraLayerId;
-  readonly index: string;
   readonly titleKey: string;
   readonly textKey: string;
   readonly chips: readonly string[];
@@ -42,21 +41,18 @@ export class SkillsComponent {
   readonly infraLayers: readonly InfraLayer[] = [
     {
       id: 'edge',
-      index: '01',
       titleKey: 'INFRA_ACC_EDGE_TITLE',
       textKey: 'INFRA_ACC_EDGE_TEXT',
       chips: ['TLS 1.3', 'HTTP/3', "Let's Encrypt", 'HSTS Preload', 'HTTP → HTTPS 301'],
     },
     {
       id: 'cicd',
-      index: '02',
       titleKey: 'INFRA_ACC_CICD_TITLE',
       textKey: 'INFRA_ACC_CICD_TEXT',
       chips: ['GitHub Actions', 'Lint & Build', 'GHCR', 'SSH Deploy', 'Docker Compose'],
     },
     {
       id: 'proxy',
-      index: '03',
       titleKey: 'INFRA_ACC_PROXY_TITLE',
       textKey: 'INFRA_ACC_PROXY_TEXT',
       chips: [
@@ -69,7 +65,6 @@ export class SkillsComponent {
     },
     {
       id: 'apps',
-      index: '04',
       titleKey: 'INFRA_ACC_APPS_TITLE',
       textKey: 'INFRA_ACC_APPS_TEXT',
       chips: [
@@ -82,7 +77,6 @@ export class SkillsComponent {
     },
     {
       id: 'mailer',
-      index: '05',
       titleKey: 'INFRA_ACC_MAILER_TITLE',
       textKey: 'INFRA_ACC_MAILER_TEXT',
       chips: [
