@@ -5,7 +5,7 @@ export const routes: Routes = [
   {
     path: '',
     component: HomePageComponent,
-    title: 'Dennis Schwarz — Frontend Developer & Web Engineer',
+    title: 'Dennis Schwarz',
   },
   {
     path: 'legal-notice',
@@ -13,7 +13,7 @@ export const routes: Routes = [
       import('./features/legal/legal-notice/legal-notice.component').then(
         (m) => m.LegalNoticeComponent,
       ),
-    title: 'Impressum / Legal Notice — Dennis Schwarz',
+    title: 'Legal Notice',
   },
   {
     path: 'privacy-policy',
@@ -21,7 +21,7 @@ export const routes: Routes = [
       import('./features/legal/privacy-policy/privacy-policy.component').then(
         (m) => m.PrivacyPolicyComponent,
       ),
-    title: 'Datenschutz / Privacy Policy — Dennis Schwarz',
+    title: 'Privacy Policy',
   },
   {
     path: '**',
